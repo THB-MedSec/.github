@@ -1,8 +1,8 @@
 Github organizatation for [MedSec research group](https://informatik.th-brandenburg.de/medsec) at [Technische Hochschule Brandenburg - University of Applied Sciences](https://www.th-brandenburg.de).
 
 ### Content
-This orgnanization is intended to collect the code which is created as part of work in the MedSec group:
-- mainly, this includes the programming efforts of the PhDs and other researchers,
+This organization is intended to collect the code which is created as part of work in the MedSec group:
+- mainly, this includes the programming efforts of the PhD students and other researchers,
 - if relevant, also students projects (mainly MSc level projects) shall store there code in here.
 
 ### Placing content here
